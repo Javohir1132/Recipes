@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RecipeX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>RecipeX</h1>
+  <p>O‘zingiz biladigan retseptlarni qo‘shing va boshqaring!</p>
+</header>
+
+<main>
+  <section class="recipe-input">
+    <select id="recipeCategory">
+      <option value="Nonushta">Nonushta</option>
+      <option value="Tushlik">Tushlik</option>
+      <option value="Kecha ovqat">Kecha ovqat</option>
+      <option value="Shirinlik">Shirinlik</option>
+      <option value="Salat">Salat</option>
+      <option value="Protein">Protein</option>
+    </select>
+
+    <input type="text" id="recipeName" placeholder="Retsept nomi">
+    <textarea id="recipeDesc" placeholder="Retsept ta'rifi..."></textarea>
+
+    <button id="addRecipeBtn">➕ Retsept qo‘shish</button>
+  </section>
+
+  <section class="recipe-list" id="recipeList"></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
